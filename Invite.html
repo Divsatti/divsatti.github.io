@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nikita & Kushagra — Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --wine:#210b12;
+  --wine2:#3a111f;
+  --cream:#f7efdf;
+  --gold:#c9a45e;
+  --gold2:#f0d99d;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  background:#16080d;
+  color:var(--cream);
+  font-family:Manrope,sans-serif;
+}
+.page {
+  min-height:100vh;
+  padding:35px 16px;
+  background:radial-gradient(ellipse at 50% 20%,#572238,#2b101a 55%,#16080d);
+}
+.wrap { max-width:760px; margin:auto; }
+.topline {
+  text-align:center;
+  color:var(--gold2);
+  letter-spacing:5px;
+  font-size:10px;
+  margin:10px 0 30px;
+  text-transform:uppercase;
+}
+.card {
+  position:relative;
+  overflow:hidden;
+  border:1px solid var(--gold);
+  outline:1px solid #c9a45e33;
+  outline-offset:7px;
+  background:linear-gradient(145deg,#451829,#1f0a12);
+  box-shadow:0 28px 90px #0009;
+  padding:55px 35px;
+  text-align:center;
+}
+.card:before {
+  content:"";
+  position:absolute;
+  inset:12px;
+  border:1px solid #c9a45e44;
+  pointer-events:none;
+}
+.om {
+  font-family:'Cormorant Garamond',serif;
+  font-size:42px;
+  color:var(--gold2);
+}
+.invocation {
+  font-family:'Cormorant Garamond',serif;
+  letter-spacing:3px;
+  color:var(--gold2);
+  margin-bottom:35px;
+}
+.eyebrow {
+  font-size:10px;
+  letter-spacing:3px;
+  line-height:2;
+  text-transform:uppercase;
+  color:#e8d5b5;
+}
+.name {
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(65px,12vw,100px);
+  font-weight:400;
+  line-height:1;
+  color:var(--gold2);
+  margin:20px 0;
+  text-shadow:0 3px 20px #0008;
+}
+.amp {
+  font-family:'Cormorant Garamond',serif;
+  font-size:34px;
+  color:var(--gold);
+}
+.flourish {
+  color:var(--gold);
+  margin:30px;
+}
+.invite-copy {
+  font-family:'Cormorant Garamond',serif;
+  font-size:22px;
+  line-height:1.5;
+}
+.date-block {
+  margin:30px auto;
+  padding:20px;
+  border-top:1px solid var(--gold);
+  border-bottom:1px solid var(--gold);
+}
+.weekday,.year {
+  letter-spacing:5px;
+  font-size:11px;
+  color:var(--gold2);
+}
+.date {
+  font-family:'Cormorant Garamond',serif;
+  font-size:38px;
+  margin:8px;
+}
+.section-label {
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:4px;
+  text-transform:uppercase;
+}
+.venue {
+  font-family:'Cormorant Garamond',serif;
+  font-size:30px;
+  color:#f3dfb8;
+}
+.address {
+  font-size:13px;
+  line-height:1.8;
+}
+.actions {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  margin:25px 0;
+}
+.btn {
+  padding:12px 20px;
+  border:1px solid var(--gold);
+  color:var(--gold2);
+  text-decoration:none;
+  font-size:11px;
+  letter-spacing:2px;
+  transition:.3s;
+}
+.btn:hover {
+  background:var(--gold);
+  color:#241019;
+}
+.map-frame {
+  width:100%;
+  height:190px;
+  border:1px solid var(--gold);
+  margin-top:20px;
+}
+.qr-row {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  margin:20px;
+}
+.qr {
+  width:85px;
+  background:white;
+  padding:5px;
+}
+.qr-note {
+  font-size:10px;
+  color:var(--gold2);
+  text-align:left;
+  line-height:1.8;
+}
+.countdown {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin:30px auto;
+}
+.timebox {
+  min-width:65px;
+  padding:12px 8px;
+  border:1px solid #c9a45e66;
+}
+.timebox strong {
+  display:block;
+  font-family:'Cormorant Garamond',serif;
+  font-size:27px;
+  color:var(--gold2);
+}
+.timebox small {
+  font-size:9px;
+  text-transform:uppercase;
+}
+.family {
+  border-top:1px solid #c9a45e66;
+  padding-top:25px;
+  margin-top:30px;
+}
+.family-title {
+  font-family:'Cormorant Garamond',serif;
+  font-size:24px;
+  color:var(--gold2);
+}
+.family p {
+  font-size:12px;
+  line-height:2;
+}
+.rsvp {
+  color:var(--gold);
+  letter-spacing:3px;
+  font-size:10px;
+  margin-top:20px;
+}
+.numbers {
+  font-size:12px;
+  margin-top:10px;
+}
+.closing {
+  font-family:'Great Vibes',cursive;
+  font-size:32px;
+  color:var(--gold2);
+  margin-top:25px;
+}
+.reveal {
+  opacity:0;
+  transform:translateY(20px);
+  animation:rise 1s ease forwards;
+}
+.d1 {animation-delay:.2s}
+.d2 {animation-delay:.4s}
+.d3 {animation-delay:.6s}
+.d4 {animation-delay:.8s}
+.d5 {animation-delay:1s}
+@keyframes rise {
+  to {opacity:1;transform:translateY(0)}
+}
+.petal {
+  position:fixed;
+  top:-30px;
+  left:var(--x);
+  width:9px;
+  height:14px;
+  background:linear-gradient(145deg,#f1d9a0,#9e5a61);
+  border-radius:90% 0 90% 0;
+  pointer-events:none;
+  animation:fall var(--dur) linear var(--delay) infinite;
+}
+@keyframes fall {
+  0% {transform:translateY(-5vh) rotate(0);opacity:0}
+  15% {opacity:.7}
+  100% {transform:translate(var(--drift),110vh) rotate(600deg);opacity:0}
+}
+@media(max-width:480px) {
+  .card {padding:50px 20px}
+  .map-frame {height:160px}
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*:before,*:after {
+    animation:none!important;
+    opacity:1!important;
+    transform:none!important;
+  }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="wrap">
+<div class="topline">A Celebration of Love</div>
+
+<main class="card">
+
+<div class="reveal">
+<div class="om">ॐ</div>
+<p class="invocation">॥ श्री गणेशाय नमः ॥</p>
+</div>
+
+<p class="eyebrow reveal d1">
+Together with their families<br>
+request the pleasure of your company<br>
+at the wedding celebration of
+</p>
+
+<div class="reveal d2">
+<h1 class="name">Nikita</h1>
+<div class="amp">&</div>
+<h1 class="name">Kushagra</h1>
+</div>
+
+<div class="flourish">✧ ───── ✦ ───── ✧</div>
+
+<p class="invite-copy reveal d3">
+Two hearts, one beautiful journey.<br>
+Join us as we begin our forever.
+</p>
+
+<div class="date-block reveal d3">
+<div class="weekday">Friday</div>
+<div class="date">11 December</div>
+<div class="year">2026</div>
+</div>
+
+<div class="reveal d4">
+<p class="section-label">The Celebration</p>
+<h2 class="venue">La Cordiall Party Hall</h2>
+<p class="address">
+2nd Floor, Cross River Mall,<br>
+Karkardooma, Delhi – 110032
+</p>
+
+<div class="actions">
+<a class="btn" target="_blank"
+href="https://www.google.com/maps/search/?api=1&query=La+Cordiall+Party+Hall%2C+Cross+River+Mall%2C+Karkardooma%2C+Delhi">
+Open Directions ↗
+</a>
+<a class="btn" target="_blank"
+href="https://www.google.com/calendar/render?action=TEMPLATE&text=Wedding%20of%20Nikita%20%26%20Kushagra&dates=20261211/20261212">
+Save the Date +
+</a>
+</div>
+
+<iframe class="map-frame"
+title="Wedding venue map"
+loading="lazy"
+src="https://maps.google.com/maps?q=La%20Cordiall%20Party%20Hall%2C%20Cross%20River%20Mall%2C%20Karkardooma%2C%20Delhi&z=15&output=embed">
+</iframe>
+
+<div class="qr-row">
+<img class="qr"
+alt="Venue QR code"
+src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi%3D1%26query%3DLa%2BCordiall%2BParty%2BHall%252C%2BCross%2BRiver%2BMall%252C%2BKarkardooma%252C%2BDelhi">
+<div class="qr-note">Scan to find<br>the venue<br>on Google Maps</div>
+</div>
+</div>
+
+<div class="reveal d5">
+<p class="section-label">Counting Down to Forever</p>
+<div class="countdown">
+<div class="timebox"><strong id="days">—</strong><small>Days</small></div>
+<div class="timebox"><strong id="hours">—</strong><small>Hours</small></div>
+<div class="timebox"><strong id="minutes">—</strong><small>Minutes</small></div>
+<div class="timebox"><strong id="seconds">—</strong><small>Seconds</small></div>
+</div>
+</div>
+
+<div class="family reveal d5">
+<h3 class="family-title">With Best Compliments From</h3>
+<p>Shri Mohan Chander Satti &<br>The Satti Family</p>
+<div class="rsvp">For Details & RSVP</div>
+<div class="numbers">
+9711474720 · 7291817299 · 9811275408
+</div>
+<div class="closing">Your presence is our blessing</div>
+</div>
+
+</main>
+</div>
+</div>
+
+<script>
+// Falling petals
+for(let i=0;i<18;i++){
+ const p=document.createElement('i');
+ p.className='petal';
+ p.style.setProperty('--x',Math.random()*100+'vw');
+ p.style.setProperty('--dur',(9+Math.random()*12)+'s');
+ p.style.setProperty('--delay',(-Math.random()*18)+'s');
+ p.style.setProperty('--drift',(Math.random()*140-70)+'px');
+ document.body.appendChild(p);
+}
+
+// Countdown
+const target=new Date(2026,11,11,0,0,0).getTime();
+
+function updateCountdown(){
+ let diff=target-Date.now();
+
+ if(diff<=0){
+  document.querySelector('.countdown').innerHTML=
+  '<div class="timebox"><strong>The day is here!</strong></div>';
+  return;
+ }
+
+ const units={
+  days:86400000,
+  hours:3600000,
+  minutes:60000,
+  seconds:1000
+ };
+
+ for(const [id,size] of Object.entries(units)){
+  const el=document.getElementById(id);
+  if(el){
+   const divisor=id==='days'?Infinity:
+   id==='hours'?24:60;
+   el.textContent=String(
+    Math.floor(diff/size)%divisor
+   ).padStart(2,'0');
+  }
+ }
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+</script>
+</body>
+</html>
